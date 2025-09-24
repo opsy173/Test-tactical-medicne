@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест по тактической медицине</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .question {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .text-center {
+            text-align: center;
+        }
+        ol {
+            padding-left: 20px;
+        }
+        li {
+            margin: 10px 0;
+        }
+        label {
+            cursor: pointer;
+            margin-left: 5px;
+        }
+        button {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 20px;
+        }
+        button:hover {
+            background: #218838;
+        }
+        #result {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 5px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="question">
+    <hr>
+    <p class="text-center"><b>ВОПРОС №1: &laquo;Что такое "красная зона" в бою?&raquo;</b></p>
+    <ol>
+        <li><input type="radio" name="quest0" id="a_1"> <label class="form-check-label" for="a_1">Зона, где происходит непосредственный контакт с противником</label></li>
+        <li><input type="radio" name="quest0" id="a_2"> <label class="form-check-label" for="a_2">Зона ведения огня</label></li>
+        <li><input type="radio" name="quest0" id="a_3"> <label class="form-check-label" for="a_3">Зона сбора раненых</label></li>
+    </ol>
+</div>
+
+<div class="question">
+    <hr>
+    <p class="text-center"><b>ВОПРОС №2: &laquo;Какое основное правило для действий в красной зоне?&raquo;</b></p>
+    <ol>
+        <li><input type="radio" name="quest1" id="b_1"> <label class="form-check-label" for="b_1">Избегать контакта с противником</label></li>
+        <li><input type="radio" name="quest1" id="b_2"> <label class="form-check-label" for="b_2">Быстро атаковать и нейтрализовать противника</label></li>
+        <li><input type="radio" name="quest1" id="b_3"> <label class="form-check-label" for="b_3">Отступить на безопасное расстояние</label></li>
+    </ol>
+</div>
+
+<div class="question">
+    <hr>
+    <p class="text-center"><b>ВОПРОС №3: &laquo;Что характеризует "желтую зону" в бою?&raquo;</b></p>
+    <ol>
+        <li><input type="radio" name="quest2" id="c_1"> <label class="form-check-label" for="c_1">Непосредственная близость к противнику</label></li>
+        <li><input type="radio" name="quest2" id="c_2"> <label class="form-check-label" for="c_2">Обеспечение огневой поддержки</label></li>
+        <li><input type="radio" name="quest2" id="c_3"> <label class="form-check-label" for="c_3">Зона, где возможна маневренная тактика</label></li>
+    </ol>
+</div>
+
+<div class="question">
+    <hr>
+    <p class="text-center"><b>ВОПРОС №4: &laquo;Кто обычно действует в "зеленой зоне"?&raquo;</b></p>
+    <ol>
+        <li><input type="radio" name="quest3" id="d_1"> <label class="form-check-label" for="d_1">Технические специалисты</label></li>
+        <li><input type="radio" name="quest3" id="d_2"> <label class="form-check-label" for="d_2">Снайперы и поддержка</label></li>
+        <li><input type="radio" name="quest3" id="d_3"> <label class="form-check-label" for="d_3">Только медики</label></li>
+    </ol>
+</div>
+
+<div class="question">
+    <hr>
+    <p class="text-center"><b>ВОПРОС №5: &laquo;Что такое тактическая медицина?&raquo;</b></p>
+    <ol>
+        <li><input type="radio" name="quest4" id="e_1"> <label class="form-check-label" for="e_1">Лечение заболеваний в полевых условиях</label></li>
+        <li><input type="radio" name="quest4" id="e_2"> <label class="form-check-label" for="e_2">Обеспечение медицинской помощи в боевых условиях</label></li>
+        <li><input type="radio" name="quest4" id="e_3"> <label class="form-check-label" for="e_3">Оперативное вмешательство в городе</label></li>
+    </ol>
+</div>
+
+<div class="question">
+    <hr>
+    <p class="text-center"><b>ВОПРОС №6: &laquo;Какой из перечисленных методов считается приоритетным при оказании первой помощи раненому?&raquo;</b></p>
+    <ol>
+        <li><input type="radio" name="quest5" id="f_1"> <label class="form-check-label" for="f_1">Установка капельницы</label></li>
+        <li><input type="radio" name="quest5" id="f_2"> <label class="form-check-label" for="f_2">Контроль кровотечения</label></li>
+        <li><input type="radio" name="quest5" id="f_3"> <label class="form-check-label" for="f_3">Операция на месте</label></li>
+    </ol>
+</div>
+
+<div class="question">
+    <hr>
+    <p class="text-center"><b>ВОПРОС №7: &laquo;Какое средство используется для остановки наружного кровотечения?&raquo;</b></p>
+    <ol>
+        <li><input type="radio" name="quest6" id="g_1"> <label class="form-check-label" for="g_1">Бинт</label></li>
+        <li><input type="radio" name="quest6" id="g_2"> <label class="form-check-label" for="g_2">Жгут</label></li>
+        <li><input type="radio" name="quest6" id="g_3"> <label class="form-check-label" for="g_3">Антибиотик</label></li>
+    </ol>
+</div>
+
+<div class="question">
+    <hr>
+    <p class="text-center"><b>ВОПРОС №8: &laquo;Каково основное правило при работе с раненым в бою?&raquo;</b></p>
+    <ol>
+        <li><input type="radio" name="quest7" id="h_1"> <label class="form-check-label" for="h_1">Безопасность для медицины и бойца</label></li>
+        <li><input type="radio" name="quest7" id="h_2"> <label class="form-check-label" for="h_2">Быстрота оказания помощи</label></li>
+        <li><input type="radio" name="quest7" id="h_3"> <label class="form-check-label" for="h_3">Стремление к максимальному количеству процедур</label></li>
+    </ol>
+</div>
+
+<div class="question">
+    <hr>
+    <p class="text-center"><b>ВОПРОС №9: &laquo;Как правильно применять жгут?&raquo;</b></p>
+    <ol>
+        <li><input type="radio" name="quest8" id="i_1"> <label class="form-check-label" for="i_1">На голое тело</label></li>
+        <li><input type="radio" name="quest8" id="i_2"> <label class="form-check-label" for="i_2">На одежду</label></li>
+        <li><input type="radio" name="quest8" id="i_3"> <label class="form-check-label" for="i_3">Выше раны, на конечности</label></li>
+    </ol>
+</div>
+
+<div class="question">
+    <hr>
+    <p class="text-center"><b>ВОПРОС №10: &laquo;Что необходимо сделать первым при появлении раненого на поле боя?&raquo;</b></p>
+    <ol>
+        <li><input type="radio" name="quest9" id="j_1"> <label class="form-check-label" for="j_1">Обеспечить его эвакуацию</label></li>
+        <li><input type="radio" name="quest9" id="j_2"> <label class="form-check-label" for="j_2">Начать медицинские процедуры</label></li>
+        <li><input type="radio" name="quest9" id="j_3"> <label class="form-check-label" for="j_3">Оценить обстановку и безопасность</label></li>
+    </ol>
+</div>
+
+<button class="btn-success btn-lg btn-block" id="apply" onclick="summary()">Получить результат</button>
+
+<div id="result"></div>
+
+<script>
+function summary() {
+    // Правильные ответы (ID правильных вариантов)
+    let rightAnswers = ["a_1", "b_2", "c_2", "d_2", "e_2", "f_2", "g_2", "h_1", "i_3", "j_3"];
+    let score = 0;
+    let resultHTML = "<h2>Результаты теста:</h2><ol>";
+
+    // Проверяем каждый вопрос
+    for (let i = 0; i < 10; i++) {
+        let questionName = "quest" + i;
+        
+        // Находим выбранный ответ в текущем вопросе
+        let selectedAnswer = document.querySelector('input[name="' + questionName + '"]:checked');
+        
+        if (selectedAnswer) {
+            if (selectedAnswer.id === rightAnswers[i]) {
+                score++;
+                resultHTML += "<li style='color: green;'>✓ Правильно!</li>";
+            } else {
+                resultHTML += "<li style='color: red;'>✗ Неправильно</li>";
+            }
+        } else {
+            resultHTML += "<li style='color: orange;'>○ Не ответили</li>";
+        }
+    }
+
+    // Выводим общий результат
+    let percentage = (score / 10) * 100;
+    resultHTML += "</ol>";
+    resultHTML += "<h3>Ваш результат: " + score + " из 10 (" + percentage.toFixed(0) + "%)</h3>";
+    
+    if (percentage >= 90) {
+        resultHTML += "<p style='color: green; font-weight: bold;'>Отлично! Вы отлично знаете тактическую медицину!</p>";
+    } else if (percentage >= 70) {
+        resultHTML += "<p style='color: orange; font-weight: bold;'>Хорошо! Но есть что повторить.</p>";
+    } else {
+        resultHTML += "<p style='color: red; font-weight: bold;'>Рекомендуем изучить материал еще раз.</p>";
+    }
+
+    // Показываем результат
+    document.getElementById("result").innerHTML = resultHTML;
+    document.getElementById("result").style.display = "block";
+    
+    // Прокручиваем к результату
+    document.getElementById("result").scrollIntoView({behavior: "smooth"});
+}
+</script>
+
+</body>
+</html>
